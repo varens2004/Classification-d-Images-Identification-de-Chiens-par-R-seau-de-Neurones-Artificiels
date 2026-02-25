@@ -1,0 +1,1 @@
+Ce projet développe un modèle capable de différencier des chiens d’autres images à l’aide d’un réseau de neurones artificiels entièrement connectés. Il inclut le prétraitement des données, l’apprentissage supervisé et l’évaluation des performances pour valider la capacité de classification.
